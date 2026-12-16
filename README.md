@@ -24,3 +24,6 @@ Build a Version-Controlled DevOps Project using Git and GitHub.
 
 ## Outcome
 Learned Git version control and GitHub collaboration workflow.
+## Feature Updates
+- Created feature branch
+- Practiced Git branching workflow
